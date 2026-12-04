@@ -13,3 +13,5 @@ successful_logins = 2
 total_attempts = failed_logins + successful_logins
 
 print("Total login attempts:", total_attempts)
+
+print("My first GitHub project!")
